@@ -1,4 +1,4 @@
-# Implementing Dockerized Celery and Django Application
+# Implementing Dockerized Celery with a Django Application
 
 Celery is a task scheduler widely used in Django projects to create asynchronous tasks. 
 
